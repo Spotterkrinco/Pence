@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (parsed.length > 0) {
         currentMembersList = parsed;
-        console.log(`[AST] Excel (üyeller.xlsx) güncel verileri başarıyla yüklendi: ${parsed.length} üye.`);
+        console.log(`[PST] Excel (üyeller.xlsx) güncel verileri başarıyla yüklendi: ${parsed.length} üye.`);
         updateStatsAndCounters(false);
         renderFeaturedMembers();
         renderMembers(currentFilter, searchInput ? searchInput.value : '');

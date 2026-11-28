@@ -1,6 +1,6 @@
-// Anadolu Spotting Team — Üye Veritabanı
+// Pence Spotting Team — Üye Veritabanı
 // Excel dosyasından (üyeller.xlsx) otomatik aktarılmıştır.
-// Toplam 26 Üye
+// Toplam 22 Üye
 
 const MEMBERS = [
   {
@@ -10,14 +10,6 @@ const MEMBERS = [
     "role": "Ekip Başkan Yardımcısı",
     "link": "https://www.instagram.com/spoterkrinco/",
     "photo": "img/members/Emir Ali Aydar.jpg"
-  },
-  {
-    "name": "spottingdeniz",
-    "fullName": "",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/spottingdeniz/",
-    "photo": ""
   },
   {
     "name": "spotter5858",
@@ -34,14 +26,6 @@ const MEMBERS = [
     "role": "Üye",
     "link": "https://www.instagram.com/ltauspotter/",
     "photo": "img/members/Ltau Spoter.jpg"
-  },
-  {
-    "name": "izmirspotterkemal",
-    "fullName": "",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/izmirspotterkemal/",
-    "photo": ""
   },
   {
     "name": "cinarspotting",
@@ -68,27 +52,11 @@ const MEMBERS = [
     "photo": ""
   },
   {
-    "name": "ncxq_spotting",
-    "fullName": "",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/ncxq_spotting/",
-    "photo": ""
-  },
-  {
     "name": "ltai_sptr",
     "fullName": "",
     "city": "",
     "role": "Üye",
     "link": "https://www.instagram.com/ltai_sptr/",
-    "photo": ""
-  },
-  {
-    "name": "planespotterkerim",
-    "fullName": "Kerim Yılmaz",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/planespotterkerim/",
     "photo": ""
   },
   {
@@ -98,14 +66,6 @@ const MEMBERS = [
     "role": "Kıdemli Yönetim Kurulu",
     "link": "https://www.instagram.com/flightnumberturk57/",
     "photo": ""
-  },
-  {
-    "name": "spotterahmet58",
-    "fullName": "Ahmet güney üzüm",
-    "city": "İstanbul/LTFJ",
-    "role": "Üye",
-    "link": "https://www.instagram.com/spotterahmet58/",
-    "photo": "img/members/Ahmet güney üzüm.jpg"
   },
   {
     "name": "spotterkutay",
@@ -130,14 +90,6 @@ const MEMBERS = [
     "role": "Yönetim Kurulu",
     "link": "https://www.instagram.com/emrespotter/",
     "photo": "img/members/Emre Bıyık.jpg"
-  },
-  {
-    "name": "aviation.t.t",
-    "fullName": "",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/aviation.t.t/",
-    "photo": ""
   },
   {
     "name": "spoting_in_cappadocia",
@@ -172,14 +124,6 @@ const MEMBERS = [
     "photo": "img/members/Mehmet Küçükalemdar.jpg"
   },
   {
-    "name": "berkxzaviation3",
-    "fullName": "",
-    "city": "",
-    "role": "Üye",
-    "link": "https://www.instagram.com/berkxzaviation3/",
-    "photo": ""
-  },
-  {
     "name": "spotter_ruzgar",
     "fullName": "Rüzgar Büyükyenigün",
     "city": "İstanbul/LTFM",
@@ -204,11 +148,35 @@ const MEMBERS = [
     "photo": ""
   },
   {
-    "name": "spottereymen6",
+    "name": "avgeekata340",
     "fullName": "",
-    "city": "İstanbul/LTFM",
-    "role": "Yönetim Kurulu Adayı",
-    "link": "https://www.instagram.com/spottereymen6/",
+    "city": "Antalya/LTAI",
+    "role": "Yönetim Kurulu",
+    "link": "https://www.instagram.com/avgeekata340/",
+    "photo": ""
+  },
+  {
+    "name": "avgeek.ilt",
+    "fullName": "",
+    "city": "",
+    "role": "Üye",
+    "link": "https://www.instagram.com/avgeek.ilt/",
+    "photo": ""
+  },
+  {
+    "name": "planespotterkerim",
+    "fullName": "",
+    "city": "",
+    "role": "Üye",
+    "link": "https://www.instagram.com/planespotterkerim/",
+    "photo": ""
+  },
+  {
+    "name": "ozier_photo",
+    "fullName": "",
+    "city": "",
+    "role": "Yönetim Kurulu",
+    "link": "https://www.instagram.com/ozier_photo/",
     "photo": ""
   }
 ];

@@ -12,9 +12,9 @@
   --white-20: rgba(255,255,255,0.2);
   --white-10: rgba(255,255,255,0.1);
   --white-05: rgba(255,255,255,0.05);
-  --accent: #e8530e;
-  --accent-hover: #ff6b24;
-  --accent-glow: rgba(232,83,14,0.3);
+  --accent: #cc1414;
+  --accent-hover: #e82020;
+  --accent-glow: rgba(204,20,20,0.3);
   --manager: #f59e0b;
   --member: #3b82f6;
   --radius: 12px;
@@ -60,6 +60,29 @@ body {
 .nav-logo {
   display: flex; align-items: center; gap: 10px;
   text-decoration: none; color: var(--white);
+}
+.nav-logo-img {
+  height: 48px;
+  width: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  transition: var(--transition);
+}
+.nav-logo-img:hover {
+  transform: scale(1.05);
+}
+.footer-logo-img {
+  height: 72px;
+  width: 72px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  transition: var(--transition);
+}
+.footer-logo-img:hover {
+  transform: scale(1.05);
 }
 .logo-icon { font-size: 24px; }
 .logo-text {
@@ -1098,6 +1121,9 @@ body {
 .footer-brand {
   display: flex; align-items: center; justify-content: center;
   gap: 10px; margin-bottom: 12px;
+}
+.footer-brand a {
+  display: flex; align-items: center; justify-content: center;
 }
 .footer-slogan {
   color: var(--white-50); font-size: 14px;
